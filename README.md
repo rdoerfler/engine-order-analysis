@@ -4,7 +4,7 @@ Extracts engine order magnitudes and positional deviations from audio recordings
 
 This tool implements the spectral analysis pipeline described in:
 
-> Doerfler & Wyse, *"Analysis-Driven Procedural Generation of an Engine Sound Dataset with Embedded Control Annotations"*, EUSIPCO 2026.
+> Doerfler & Wyse, *"Analysis-Driven Procedural Generation of an Engine Sound Dataset with Embedded Control Annotations"*, EUSIPCO 2026. [[arXiv]](https://arxiv.org/abs/2603.07584)
 
 ## Overview
 
