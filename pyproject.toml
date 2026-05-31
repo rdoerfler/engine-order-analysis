@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "engine-order-analysis"
+version = "1.0.0"
+description = "Engine order extraction from audio recordings via pitch-adaptive spectral analysis."
+readme = "README.md"
+license = {text = "CC-BY-NC-4.0"}
+authors = [
+    {name = "Robin Doerfler", email = "robin.doerfler@impulse-audio-lab.com"},
+]
+requires-python = ">=3.9"
+dependencies = [
+    "numpy>=1.22",
+    "scipy>=1.8",
+    "librosa>=0.9",
+    "matplotlib>=3.5",
+]
+
+[project.scripts]
+engine-order-analysis = "engine_order_analysis.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["engine_order_analysis*"]
